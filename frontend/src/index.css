@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap');
+
+:root {
+  --paper: #eef5f2;
+  --paper-warm: #f9f5ef;
+  --ink: #122021;
+  --ink-soft: #375658;
+  --teal-700: #1c6a69;
+  --edge: rgba(16, 62, 61, 0.22);
+  --shadow: 0 20px 40px rgba(24, 53, 58, 0.16);
+
+  --font-heading: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+  --font-body: 'IBM Plex Sans', 'Verdana', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at 85% 8%, rgba(252, 194, 139, 0.45), transparent 35%),
+    radial-gradient(circle at 12% 74%, rgba(123, 207, 192, 0.42), transparent 36%),
+    linear-gradient(140deg, var(--paper), var(--paper-warm));
+}
+
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::before {
+  inset: 8% auto auto 2%;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(21, 83, 81, 0.24);
+  border-radius: 43% 57% 62% 38% / 37% 46% 54% 63%;
+}
+
+body::after {
+  right: 5%;
+  bottom: 9%;
+  width: 180px;
+  height: 180px;
+  border: 1px dashed rgba(28, 106, 105, 0.28);
+  border-radius: 36% 64% 48% 52% / 60% 40% 60% 40%;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+p,
+li {
+  line-height: 1.55;
+}
+
+a {
+  color: inherit;
+}
